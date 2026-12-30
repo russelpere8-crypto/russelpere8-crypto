@@ -230,19 +230,27 @@ Développement d'un assistant intelligent destiné à coordonner et automatiser 
 
 ---
 
-## 🎓 Certifications
+## 🏅 Certifications
 
-### CS50's Introduction to Programming with Python — Harvard University
+### 🎓 CS50's Introduction to Programming with Python
+**Harvard University — HarvardX**
 
-**Certification obtenue**
+<badge>Certification obtenue</badge>
 
-- Organisme : Harvard University — HarvardX.
-- Credential ID : `1eedb476-7bb2-416e-b95e-366aa87ba9c1`.
+Formation consacrée aux fondamentaux et aux concepts avancés de Python, notamment :
+
+- Fonctions, variables et structures de contrôle.
+- Exceptions et gestion des erreurs.
+- Tests automatisés.
+- Programmation orientée objet.
+- Expressions régulières.
+- Manipulation de fichiers.
+
+**Credential ID :** `1eedb476-7bb2-416e-b95e-366aa87ba9c1`
 
 🏅 [Vérifier mon certificat officiel](https://cs50.harvard.edu/certificates/1eedb476-7bb2-416e-b95e-366aa87ba9c1)
 
-### Microsoft Azure Data Fundamentals — DP-900
-
+### ☁️ Microsoft Azure Data Fundamentals — DP-900
 Préparation en cours.
 
 ---
