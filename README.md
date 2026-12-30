@@ -92,7 +92,7 @@ Développement d'une solution de Machine Learning industrialisée permettant de 
 - F1-score : 60,54 %
 - ROC-AUC : 83,21 %
 
-🔗 [Voir mes dépôts GitHub](https://github.com/russelpere8-crypto)
+🔗 [Voir mes dépôts GitHub](https://github.com/russelpere8-crypto/ChurnOps)
 
 ### 2. PublicSpend Intelligence — Plateforme Data Engineering & Business Intelligence
 
